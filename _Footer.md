@@ -1,0 +1,1 @@
+VoidCurrency is developed by **Mantice** for versions 1.8+

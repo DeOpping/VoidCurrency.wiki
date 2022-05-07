@@ -1,4 +1,7 @@
 # config.yml
+<details>
+  <summary>config.yml</summary>
+
 ```yml
 # VoidCurrency
 # Developed by Mantice
@@ -25,8 +28,12 @@ storage:
     password: password
     pool: 10
 ```
-***
+</details>
+
 # messages.yml
+<details>
+  <summary>messages.yml</summary>
+
 ```yml
 # VoidCurrency
 # Developed by Mantice
@@ -66,8 +73,12 @@ balance:
     - "<dark_gray>| <reset>Money: <green>$%vault_eco_balance_fixed%"
     - "<dark_gray>| <reset>Tokens: <yellow>%voidcurrency_balance_token_fixed%"
 ```
-***
+</details>
+
 # permissions.yml
+<details>
+  <summary>permissions.yml</summary>
+
 ```yml
 # VoidCurrency
 # Developed by Mantice
@@ -84,8 +95,12 @@ balance-other: voidcurrency.balance.other
 # Use {CURRENCY} in the permission to allow per-currency permissions!
 pay: voidcurrency.pay.{CURRENCY}
 ```
-***
+</details>
+
 # currency.yml
+<details>
+  <summary>currency.yml</summary>
+
 ```yml
 # VoidCurrency
 # Developed by Mantice
@@ -106,3 +121,4 @@ currencies:
       maximum: 0
       allow-decimals: true
 ```
+</details>

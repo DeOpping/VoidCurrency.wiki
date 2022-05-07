@@ -1,4 +1,4 @@
-## Welcome to the VoidCurrency wiki!
-
+**Welcome to the VoidCurrency wiki!**
+***
 **Pages:**
 > <a href="/">Default Config</a>
